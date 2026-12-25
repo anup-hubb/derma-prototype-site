@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Book an Appointment | Dermis 365</title>
+<meta name="description" content="Book your consultation at Dermis 365. AI skin analysis with a qualified Doctor. Open all days in Bengaluru." />
+<link rel="canonical" href="https://dermis365.com/book/" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="page-transition-overlay"><div class="curtain"></div><div class="curtain-logo">Dermis <span class="logo-accent">365</span></div></div>
+
+<header class="site-header" id="siteHeader" role="banner">
+    <div class="header-inner container">
+        <div class="logo"><a href="index.html" aria-label="Dermis 365 Home"><span class="logo-text">Dermis <span class="logo-accent">365</span></span></a></div>
+        <nav class="main-nav" aria-label="Main navigation">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown"><a href="treatments.html">Treatments <span class="caret">&#9660;</span></a>
+                    <div class="mega-menu">
+                        <div class="mm-col"><h4>Face &amp; Skin</h4><a href="laser-toning-q-switch.html">Laser Toning</a><a href="melasma-protocol.html">Melasma Protocol</a><a href="picosecond-laser.html">Picosecond Laser</a><a href="brightening-peel.html">Brightening Peel</a><a href="cosmelan-peel.html">Cosmelan Peel</a></div>
+                        <div class="mm-col"><h4>Hair &amp; Scalp</h4><a href="prp-therapy.html">PRP Therapy</a><a href="hair-transplant.html">Hair Transplant</a><a href="scalp-micropigmentation.html">Scalp Micropigmentation</a></div>
+                        <div class="mm-col"><h4>Age Reversal</h4><a href="botox.html">Botox</a><a href="fillers.html">Fillers</a><a href="thread-lift.html">Thread Lift</a></div>
+                        <div class="mm-col"><h4>Body Sculpting</h4><a href="coolsculpting.html">CoolSculpting</a><a href="lipo.html">Lipo</a></div>
+                        <div class="mm-col"><h4>IV Therapy</h4><a href="glutathione-drip.html">Glutathione</a><a href="vitamin-c-drip.html">Vitamin C</a></div>
+                        <div class="mm-col"><h4>Wellness</h4><a href="nutrition.html">Nutrition</a><a href="detox.html">Detox</a></div>
+                    </div>
+                </li>
+                <li><a href="concerns.html">Concerns</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="help.html">Help Center</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="book.html" class="btn btn-primary btn-sm">Book Now</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+        </div>
+    </div>
+</header>
+<div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<div class="page-content">
+
+<section class="hero" style="min-height:50vh;">
+<div class="hero-bg" style="background-image:url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1920&q=80');"></div>
+<div class="hero-overlay"></div>
+<div class="hero-content container">
+<span class="hero-sup">Book Now</span>
+<h1 class="hero-title">Book your <em>consultation</em></h1>
+<p class="hero-subtitle">A Doctor consultation with AI skin analysis. Open all days.</p>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+<div class="book-grid fade-up">
+
+<div class="book-summary">
+<h3>What to expect</h3>
+<div class="book-steps">
+<div class="book-step">
+<span class="num">1</span>
+<h4>Fill in your details</h4>
+<p>Name, contact info and preferred date</p>
+</div>
+<div class="book-step">
+<span class="num">2</span>
+<h4>Choose a time slot</h4>
+<p>Pick from available slots</p>
+</div>
+<div class="book-step">
+<span class="num">3</span>
+<h4>Confirmation</h4>
+<p>We will confirm via WhatsApp or call</p>
+</div>
+<div class="book-step">
+<span class="num">4</span>
+<h4>Visit us</h4>
+<p>AI skin analysis + Doctor consultation</p>
+</div>
+</div>
+</div>
+
+<div class="book-form-card">
+<h3>Your details</h3>
+<p>All fields marked <span>*</span> are required.</p>
+<form id="bookForm">
+<div class="form-row">
+<div class="form-group">
+<label for="bookFullName">Full Name <span>*</span></label>
+<input type="text" id="bookFullName" name="fullName" required />
+</div>
+<div class="form-group">
+<label for="bookPhone">Phone <span>*</span></label>
+<input type="tel" id="bookPhone" name="phone" required />
+</div>
+</div>
+<div class="form-group">
+<label for="bookEmail">Email</label>
+<input type="email" id="bookEmail" name="email" />
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="bookDate">Preferred Date <span>*</span></label>
+<input type="date" id="bookDate" name="date" required />
+</div>
+<div class="form-group">
+<label for="bookConcern">Concern</label>
+<select id="bookConcern" name="concern">
+<option>Pigmentation</option>
+<option>Acne</option>
+<option>Hair Loss</option>
+<option>Anti-Aging</option>
+<option>Skin Brightening</option>
+<option>General Check-up</option>
+<option>Other</option>
+</select>
+</div>
+</div>
+<div class="form-group">
+<label>Preferred Time <span>*</span></label>
+<div class="time-slots">
+<button type="button" class="time-slot" data-time="10:30">10:30 AM</button>
+<button type="button" class="time-slot" data-time="11:30">11:30 AM</button>
+<button type="button" class="time-slot" data-time="12:30">12:30 PM</button>
+<button type="button" class="time-slot" data-time="14:00">2:00 PM</button>
+<button type="button" class="time-slot" data-time="15:00">3:00 PM</button>
+<button type="button" class="time-slot" data-time="16:00">4:00 PM</button>
+<button type="button" class="time-slot" data-time="17:00">5:00 PM</button>
+<button type="button" class="time-slot" data-time="18:30">6:30 PM</button>
+</div>
+</div>
+<div class="form-group">
+<label for="bookNotes">Additional Notes</label>
+<textarea id="bookNotes" name="notes" rows="3" placeholder="Any specific concerns or questions..."></textarea>
+</div>
+<button type="submit" class="btn btn-primary btn-lg">Book Appointment</button>
+</form>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section cta-banner fade-up">
+<div class="container cta-inner">
+<h2>Need help <em>choosing?</em></h2>
+<p class="cta-subtitle">Call us and we will help you find the right time.</p>
+<div class="cta-actions">
+<a href="tel:+918884456666" class="btn btn-primary">Call +91 88844 56666</a>
+<a href="#" class="btn btn-whatsapp">WhatsApp Us</a>
+</div>
+</div>
+</section>
+
+</div><!-- /page-content -->
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
+<a href="#" class="chat-widget" aria-label="Chat with us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Chat with us</a>
+<script src="script.js" defer></script>
+
+<footer class="site-footer" role="contentinfo">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand"><span class="footer-logo">Dermis <span class="logo-accent">365</span></span><p class="footer-tagline">Advanced dermatology &amp; laser care in Bengaluru.</p><address class="footer-address">1st Floor, NDV Towers, 22 Kanakapura Main Road,<br />Raghuvanahalli, Bengaluru &#8212; 560109</address><div class="footer-social"><a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a><a href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="#" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 6.7a2.5 2.5 0 0 0-1.8-1.8C19 4.5 12 4.5 12 4.5s-7 0-8.7.4a2.5 2.5 0 0 0-1.8 1.8C1 8.4 1 12 1 12s0 3.6.5 5.3a2.5 2.5 0 0 0 1.8 1.8C5 19.5 12 19.5 12 19.5s7 0 8.7-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.6 23 12 23 12s0-3.6-.5-5.3z"/><polygon points="10 15.5 15.5 12 10 8.5 10 15.5"/></svg></a></div></div>
+            <div class="footer-nav"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+            <div class="footer-nav"><h4>Treatments</h4><ul><li><a href="laser-toning-q-switch.html">Laser Toning</a></li><li><a href="melasma-protocol.html">Melasma Protocol</a></li><li><a href="picosecond-laser.html">Picosecond Laser</a></li><li><a href="brightening-peel.html">Brightening Peel</a></li></ul></div>
+            <div class="footer-contact"><h4>Contact</h4><p><a href="tel:+918884456666">+91 88844 56666</a></p><p><a href="mailto:contact@dermis365.com">contact@dermis365.com</a></p><p class="footer-hours">Mon&#8211;Sun: 10:30 AM &#8211; 8:30 PM</p><a href="#" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener">Get Directions</a></div>
+        </div>
+        <div class="footer-bottom"><p>&copy; <span id="currentYear">2026</span> Dermis 365. All rights reserved.</p></div>
+    </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gallery | Dermis 365</title>
+    <meta name="description" content="View real patient results from Dermis 365 dermatology clinic in Bengaluru. Before and after gallery showcasing pigmentation, acne, skin tone and hair treatments." />
+    <link rel="canonical" href="https://dermis365.com/gallery/" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <div class="page-transition-overlay"><div class="curtain"></div><div class="curtain-logo">Dermis <span class="logo-accent">365</span></div></div>
+
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="site-header" id="siteHeader" role="banner">
+        <div class="header-inner container">
+            <div class="logo"><a href="index.html" aria-label="Dermis 365 — Home"><span class="logo-text">Dermis <span class="logo-accent">365</span></span></a></div>
+            <nav class="main-nav" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="index.html">Home</a></li>
+                    <li class="dropdown"><a href="treatments.html">Treatments <span class="caret">▼</span></a>
+                        <div class="mega-menu">
+                            <div class="mm-col"><h4>Face &amp; Skin</h4><a href="laser-toning-q-switch.html">Laser Toning</a><a href="melasma-protocol.html">Melasma Protocol</a><a href="picosecond-laser.html">Picosecond Laser</a><a href="brightening-peel.html">Brightening Peel</a><a href="cosmelan-peel.html">Cosmelan Peel</a></div>
+                            <div class="mm-col"><h4>Hair &amp; Scalp</h4><a href="prp-therapy.html">PRP Therapy</a><a href="hair-transplant.html">Hair Transplant</a><a href="scalp-micropigmentation.html">Scalp Micropigmentation</a></div>
+                            <div class="mm-col"><h4>Age Reversal</h4><a href="botox.html">Botox</a><a href="fillers.html">Fillers</a><a href="thread-lift.html">Thread Lift</a></div>
+                            <div class="mm-col"><h4>Body Sculpting</h4><a href="coolsculpting.html">CoolSculpting</a><a href="lipo.html">Lipo</a></div>
+                            <div class="mm-col"><h4>IV Therapy</h4><a href="glutathione-drip.html">Glutathione</a><a href="vitamin-c-drip.html">Vitamin C</a></div>
+                            <div class="mm-col"><h4>Wellness</h4><a href="nutrition.html">Nutrition</a><a href="detox.html">Detox</a></div>
+                        </div>
+                    </li>
+                    <li><a href="concerns.html">Concerns</a></li>
+                    <li><a href="offers.html">Offers</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="help.html">Help Center</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <a href="book.html" class="btn btn-primary btn-sm">Book Now</a>
+                <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+    </header>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+
+    <div class="page-content">
+
+        <!-- HERO -->
+        <section class="hero" style="min-height:50vh;background:var(--color-bg-dark);" aria-labelledby="gallery-hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content container">
+                <span class="hero-sup">Gallery</span>
+                <h1 id="gallery-hero" class="hero-title">Results that<br /><em>speak for themselves</em></h1>
+                <p class="hero-subtitle">Real patients, real results. Individual outcomes vary — these are representative examples of what Doctor-supervised treatment can achieve.</p>
+            </div>
+        </section>
+
+        <!-- GALLERY FILTERS -->
+        <section class="section" aria-label="Gallery">
+            <div class="container">
+                <div class="gallery-filters fade-up">
+                    <button class="gallery-filter-btn active" data-filter="all">All</button>
+                    <button class="gallery-filter-btn" data-filter="pigmentation">Pigmentation</button>
+                    <button class="gallery-filter-btn" data-filter="skin-tone">Skin Tone</button>
+                    <button class="gallery-filter-btn" data-filter="acne">Acne</button>
+                    <button class="gallery-filter-btn" data-filter="hair">Hair</button>
+                </div>
+
+                <div class="gallery-grid">
+
+                    <div class="gallery-item fade-up" data-category="pigmentation">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80" alt="Melasma treatment before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Melasma Treatment</span>
+                            <span class="gallery-item-tag">8 Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="skin-tone">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=600&q=80" alt="Skin brightening before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Skin Brightening</span>
+                            <span class="gallery-item-tag">6 Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="acne">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80" alt="Acne scar reduction before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Acne Scar Reduction</span>
+                            <span class="gallery-item-tag">4 Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="pigmentation">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=600&q=80" alt="Sun spot removal before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Sun Spot Removal</span>
+                            <span class="gallery-item-tag">2 Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="hair">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Hair restoration before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Hair Restoration</span>
+                            <span class="gallery-item-tag">PRP Therapy</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="skin-tone">
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80" alt="Even skin tone before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Even Skin Tone</span>
+                            <span class="gallery-item-tag">Laser Toning</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="acne">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80" alt="Active acne treatment before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Active Acne</span>
+                            <span class="gallery-item-tag">Chemical Peel</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="pigmentation">
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=600&q=80" alt="Post-acne marks before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Post-Acne Marks</span>
+                            <span class="gallery-item-tag">6 Sessions</span>
+                        </div>
+                    </div>
+
+                    <div class="gallery-item fade-up" data-category="hair">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?auto=format&fit=crop&w=600&q=80" alt="Hair density treatment before and after" loading="lazy" />
+                        <div class="gallery-item-overlay">
+                            <span class="gallery-item-label">Hair Density</span>
+                            <span class="gallery-item-tag">Growth Factors</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <p class="compliance-note fade-up">Results shown are representative and individual outcomes vary. All treatments are Doctor-supervised. Consultation required before treatment.</p>
+            </div>
+        </section>
+
+        <!-- CTA BANNER -->
+        <section class="cta-banner" aria-label="Book a consultation">
+            <div class="container">
+                <h2 class="section-title fade-up">See your own <em>transformation</em></h2>
+                <p class="fade-up">Book a consultation to find out what treatment can do for your specific concern.</p>
+                <div class="cta-actions fade-up">
+                    <a href="book.html" class="btn btn-primary btn-lg">Book Consultation</a>
+                    <a href="treatments.html" class="btn btn-outline-light btn-lg">View Treatments</a>
+                </div>
+            </div>
+        </section>
+
+    </div><!-- /page-content -->
+
+    <footer class="site-footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand"><span class="footer-logo">Dermis <span class="logo-accent">365</span></span><p class="footer-tagline">Advanced dermatology &amp; laser care in Bengaluru.</p><address class="footer-address">1st Floor, NDV Towers, 22 Kanakapura Main Road,<br />Raghuvanahalli, Bengaluru — 560109</address><div class="footer-social"><a href="#" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.4A4 4 0 1 1 12.6 8 4 4 0 0 1 16 11.4z"/><line x1="17.5" y1="6.5" x2="17.5" y2="6.5"/></svg></a><a href="#" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="#" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22.5 6.7a2.5 2.5 0 0 0-1.8-1.8C19 4.5 12 4.5 12 4.5s-7 0-8.7.4a2.5 2.5 0 0 0-1.8 1.8C1 8.4 1 12 1 12s0 3.6.5 5.3a2.5 2.5 0 0 0 1.8 1.8C5 19.5 12 19.5 12 19.5s7 0 8.7-.4a2.5 2.5 0 0 0 1.8-1.8C23 15.6 23 12 23 12s0-3.6-.5-5.3z"/><polygon points="10 15.5 15.5 12 10 8.5 10 15.5"/></svg></a></div></div>
+                <div class="footer-nav"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="treatments.html">Treatments</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+                <div class="footer-nav"><h4>Treatments</h4><ul><li><a href="laser-toning-q-switch.html">Laser Toning</a></li><li><a href="melasma-protocol.html">Melasma Protocol</a></li><li><a href="picosecond-laser.html">Picosecond Laser</a></li><li><a href="brightening-peel.html">Brightening Peel</a></li></ul></div>
+                <div class="footer-contact"><h4>Contact</h4><p><a href="tel:+918884456666">+91 88844 56666</a></p><p><a href="mailto:contact@dermis365.com">contact@dermis365.com</a></p><p class="footer-hours">Mon–Sun: 10:30 AM – 8:30 PM</p><a href="#" class="btn btn-outline-light btn-sm" target="_blank" rel="noopener">Get Directions</a></div>
+            </div>
+            <div class="footer-bottom"><p>&copy; <span id="currentYear">2026</span> Dermis 365. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 15l-6-6-6 6"/></svg></button>
+    <a href="#" class="chat-widget" aria-label="Chat with us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Chat with us</a>
+
+    <div class="lightbox" id="galleryLightbox">
+        <button class="lightbox-close" aria-label="Close lightbox">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+        <img class="lightbox-img" src="" alt="" />
+        <div class="lightbox-caption"></div>
+    </div>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
